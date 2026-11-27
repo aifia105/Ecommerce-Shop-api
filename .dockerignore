@@ -1,0 +1,8 @@
+.git
+.idea
+.vscode
+target
+.env
+.env.example
+*.iml
+README.md
