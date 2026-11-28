@@ -38,10 +38,14 @@ pipeline {
         stage('SonarQube Analysis') {
             steps {
                 withSonarQubeEnv('sonarqube') {
-                    sh 'mvn sonar:sonar -Dsonar.projectKey=springboot-app'
-                }
-            }
-        }
+                   sh '''
+                       mvn org.sonarsource.scanner.maven:sonar-maven-plugin:sonar \
+                       -Dsonar.projectKey=springboot-app \
+                       -Dsonar.projectName=springboot-app
+                      '''
+          }
+      }
+   }
 
         stage('Docker Build') {
             steps {
