@@ -16,6 +16,4 @@ cd Ecommerce-Shop-api
 
 Use Maven to build and run the application:
 
-```bash
-./mvnw spring-boot:run
-```
+
